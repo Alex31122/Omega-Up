@@ -1,0 +1,1 @@
+{"name":"Local: C5U","url":"c:\\Users\\hecto\\Desktop\\Omega Up\\C5U.cpp","tests":[{"id":1677725042354,"input":"5\n7 4\n9 3\n1 1\n10 10\n4 5","output":"11\n12\n2\n20\n9"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\hecto\\Desktop\\Omega Up\\C5U.cpp","group":"local","local":true}
