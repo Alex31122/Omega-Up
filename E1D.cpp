@@ -1,34 +1,22 @@
 #include <iostream>
-#include <bits/stdc++.h>
+#include <vector>
 
 using namespace std;
 
 int main(){
 
-    long long int P,n,j = 1, arr[100000], arr2[100000], contador = 0, k = 0;
-    cin >> P >> n;
-    for (int i = 0; i < n; i++)
+    unsigned int N, C, C2;
+    cin >> N >> C;
+    vector<int> vec(N, 0);
+    for (unsigned i = 0; i < C; i++)
     {
-        cin >> arr[i]; 
+        cin >> C2;
+        vec[C2 -1] += 1;
     }
-
-    sort(arr, arr + n);
-    for (int i = 0; i < n; i++)
+    for (unsigned i = 0; i < vec.size(); i++)
     {
-        contador = 0;
-        while(arr[k] == j)
-        {
-            contador++;
-            arr2[j-1] = contador;
-            k++;
-        }
-        j++;
+        cout << vec.at(i) << endl;
     }
-
-    for (int i = 0; i < P; i++)
-    {
-        cout << arr2[i] <<endl;
-    }
-
+    
     return 0;
 }
